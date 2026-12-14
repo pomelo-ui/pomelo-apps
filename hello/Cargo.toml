@@ -3,7 +3,7 @@ name = "hello"
 version = "0.1.0"
 edition = "2021"
 description = "A standard iced program: the hello signature, drawn through iced's canvas"
-license = "GPL-3.0-only"
+license = "Apache-2.0"
 
 # A member of the workspace at the root of this repository (`Cargo.toml`): that is what lets
 # `cargo test --workspace` run all seven apps against one lock while each stays its own crate, with

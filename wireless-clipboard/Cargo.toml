@@ -3,7 +3,7 @@ name = "wireless-clipboard"
 version = "0.1.0"
 edition = "2021"
 description = "A standard iced program: wireless clipboard web server and QR pairing"
-license = "GPL-3.0-only"
+license = "Apache-2.0"
 
 [dependencies]
 iced = { version = "0.14", default-features = false, features = ["thread-pool", "x11", "wayland", "qr_code"] }

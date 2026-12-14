@@ -3,7 +3,7 @@ name = "alarm-clock"
 version = "0.1.0"
 edition = "2021"
 description = "A clean and elegant iOS-inspired Alarm Clock app for Pomelo OS"
-license = "GPL-3.0-only"
+license = "Apache-2.0"
 
 [dependencies]
 iced = { version = "0.14", default-features = false, features = ["thread-pool", "x11", "wayland"] }
